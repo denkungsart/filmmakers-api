@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Showreel Media'
+description: 'Endpoint to retrieve a video or audio of a showreel, including links to the media files.'
 ---
 
 import Tabs from '@theme/Tabs';

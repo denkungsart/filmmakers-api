@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Pagination'
+description: 'Pagination of list endpoints with the page and per_page parameters and the Link header.'
 ---
 
 # Pagination

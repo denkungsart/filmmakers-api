@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Talent Agencies'
+description: 'Endpoint to retrieve a talent agency with its address and employees.'
 ---
 
 import Tabs from '@theme/Tabs';

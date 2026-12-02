@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Blog Posts'
+description: 'Endpoints to list blog posts and to retrieve a specific blog post.'
 ---
 
 import Tabs from '@theme/Tabs';

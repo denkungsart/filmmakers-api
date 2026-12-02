@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Crew Profiles'
+description: 'Endpoints to list crew profiles and to retrieve a specific crew profile.'
 ---
 
 import Tabs from '@theme/Tabs';

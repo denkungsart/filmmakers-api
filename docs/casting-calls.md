@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Casting Calls'
+description: 'Endpoints to list casting calls and to retrieve a specific casting call (beta).'
 ---
 
 import Tabs from '@theme/Tabs';

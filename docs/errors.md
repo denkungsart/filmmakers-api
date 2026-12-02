@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Error Codes'
+description: 'HTTP status codes used by the API, including 410 Gone for merged and deleted resources.'
 ---
 
 # Error Codes

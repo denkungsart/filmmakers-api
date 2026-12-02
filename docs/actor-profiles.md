@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Actor Profiles'
+description: 'Endpoints to list actor profiles and to retrieve a specific actor profile with its vita, pictures and showreel IDs.'
 ---
 
 import Tabs from '@theme/Tabs';
