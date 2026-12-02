@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Messages'
+description: 'Endpoints to retrieve messages such as casting invitations sent via Filmmakers (beta).'
 ---
 
 import Tabs from '@theme/Tabs';

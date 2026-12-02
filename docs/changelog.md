@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Changelog'
+description: 'Dated list of changes to the Filmmakers API.'
 ---
 
 # Changelog

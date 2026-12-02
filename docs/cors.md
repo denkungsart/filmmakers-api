@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'CORS'
+description: 'The API supports Cross-Origin Resource Sharing (CORS) for requests from any origin.'
 ---
 
 # Cross-Origin Resource Sharing (CORS)

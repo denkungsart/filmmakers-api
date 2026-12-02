@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Webhooks'
+description: 'Receive notifications about events for actor profiles on your server (beta).'
 ---
 
 import Tabs from '@theme/Tabs';

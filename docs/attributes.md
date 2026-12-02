@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Attributes'
+description: 'Endpoints for the keys and localized labels of profile attributes that are closed lists, such as languages or nationalities.'
 ---
 
 import Tabs from '@theme/Tabs';

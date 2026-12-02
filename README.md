@@ -23,6 +23,7 @@ Every push to `main` builds the site and deploys it to GitHub Pages via `.github
 - Pages live in `docs/` and are written in MDX (`.md` files can use components such as `Tabs`).
 - The sidebar structure is defined in `sidebars.js`; the label for each entry comes from the doc's `sidebar_label` front matter.
 - Mark an endpoint as beta by giving its sidebar entry `className: 'sidebar-item-beta'`.
+- The build also writes `llms.txt`, `llms-full.txt` and a Markdown version of every page for AI agents ([docusaurus-plugin-llms](https://github.com/rachfop/docusaurus-plugin-llms), configured in `docusaurus.config.js`). Give each page a `description` in its front matter, as it is used in `llms.txt`, and add new pages to the plugin's `includeOrder`.
 
 When adding or changing an endpoint:
 

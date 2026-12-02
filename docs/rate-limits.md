@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Rate Limits'
+description: 'Request quota per IP address, the 429 response and the rate limit headers.'
 ---
 
 # Rate Limits

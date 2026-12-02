@@ -9,7 +9,7 @@ const sidebars = {
     {
       type: 'category',
       label: 'Getting Started',
-      items: ['introduction', 'quickstart', 'authentication'],
+      items: ['introduction', 'quickstart', 'authentication', 'ai'],
     },
     'api-reference',
     {

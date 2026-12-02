@@ -35,6 +35,48 @@ const config = {
     locales: ['en'],
   },
 
+  plugins: [
+    [
+      // Writes llms.txt, llms-full.txt and a Markdown version of every page
+      // into the build output (see docs/ai.md).
+      'docusaurus-plugin-llms',
+      {
+        title: 'Filmmakers API',
+        description:
+          'Reference for the RESTful JSON API of Filmmakers (filmmakers.eu), a casting platform. It provides read access to actor and crew profiles, talent agencies, showreels and blog posts.',
+        rootContent:
+          'AI agents: read "Using the API with AI Agents" first. It explains how to handle the API key and how to work with the API. All endpoints are relative to the base URL https://www.filmmakers.eu/api/v1/.',
+        fullRootContent:
+          'AI agents: read "Using the API with AI Agents" first. It explains how to handle the API key and how to work with the API.',
+        generateMarkdownFiles: true,
+        excludeImports: true,
+        pathTransformation: {ignorePaths: ['docs']},
+        includeOrder: [
+          'introduction.md',
+          'quickstart.md',
+          'authentication.md',
+          'ai.md',
+          'api-reference.md',
+          'cors.md',
+          'rate-limits.md',
+          'pagination.md',
+          'errors.md',
+          'webhooks.md',
+          'attributes.md',
+          'actor-profiles.md',
+          'crew-profiles.md',
+          'talent-agencies.md',
+          'blog-posts.md',
+          'showreels.md',
+          'showreel-media.md',
+          'messages.md',
+          'casting-calls.md',
+          'changelog.md',
+        ],
+      },
+    ],
+  ],
+
   presets: [
     [
       'classic',

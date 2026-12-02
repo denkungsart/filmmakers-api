@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Quickstart'
+description: 'Make your first request to the Filmmakers API.'
 ---
 
 import Tabs from '@theme/Tabs';
@@ -11,7 +12,7 @@ Get up and running with the Filmmakers API in minutes.
 
 ## Prerequisites
 
-Before you begin, you'll need an API key. Request one through [our support page](https://www.filmmakers.eu/contact/new).
+Before you begin, you'll need an API key. Actors on Premium+ create one in their [account settings](https://www.filmmakers.eu/users/edit) under "API access"; for all other use cases, request one through [our support page](https://www.filmmakers.eu/contact/new). See [Getting an API Key](/authentication#getting-an-api-key).
 
 ## Make Your First Request
 
@@ -122,5 +123,6 @@ See [Pagination](/pagination) for more details.
 
 - Browse the [API Reference](/api-reference) for a complete list of endpoints
 - Learn about [Authentication](/authentication) options including OAuth
+- Let an [AI agent](/ai) work with the API
 - Explore [Actor Profiles](/actor-profiles) and [Crew Profiles](/crew-profiles) endpoints
 - Check [Rate Limits](/rate-limits) to understand usage limits

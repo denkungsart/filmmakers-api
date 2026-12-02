@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'Showreels'
+description: 'Endpoint to retrieve a showreel of an actor profile.'
 ---
 
 import Tabs from '@theme/Tabs';

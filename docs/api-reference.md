@@ -1,5 +1,6 @@
 ---
 sidebar_label: 'API Reference'
+description: 'Base URL, overview of all endpoints and common parameters.'
 ---
 
 # API Reference
