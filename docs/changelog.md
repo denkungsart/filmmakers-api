@@ -5,6 +5,7 @@ description: 'Dated list of changes to the Filmmakers API.'
 
 # Changelog
 
+- (2026-12-14) **ActorProfiles#show**: Added new field `production_status` to Vita (`in_development`, `in_production` or `null`). `in_development` stays unchanged. Credits are sorted by the production status.
 - (2026-09-23) **CastingCalls#index**: Added the optional `current=true` filter to return casting calls with a current opportunity visible to the API key, including role-specific deadlines.
 - (2026-08-07) **ActorProfiles#show/Attributes#show**: Added optional month precision and qualification fields for primary and other professional training, plus the localized qualification catalogue.
 - (2026-07-31) **ActorProfiles#show**: Added `main_picture_portrait` to picture objects.
